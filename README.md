@@ -25,7 +25,6 @@ I'm a third-year Computer Engineering student at Naresuan University, passionate
 ### 📊 My GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nemo5641&show_icons=true&theme=radical" alt="Nemo5641's GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nemo5641&layout=compact&theme=radical" alt="Top Langs" />
 </p>
 
